@@ -19,3 +19,11 @@ Importar el repositorio en Vercel como sitio estático (o cualquier hosting est�
 ## Enlace de la demo en Muse
 
 https://muse.ai/s/mi-restaurant-xkl6xjxlq8duxzxs/WAhmSp7Ql449ExsF8GSGgoxiaxb-WDhDhHMuV3icx2g
+
+## Opiniones — reseñas de Google en vivo (30 nov 2026)
+
+- Sección «Opiniones» entre el menú destacado y las reservas: tira horizontal de tarjetas que se desplaza sola de derecha a izquierda, unas 4 visibles en escritorio (menos en pantallas angostas), ciclo de 90 segundos, con pausa al pasar el cursor o enfocar y botón de pausa/reanudar; sin movimiento automático si el sistema pide movimiento reducido.
+- Tarjetas compactas: el texto se recorta a 6 líneas con puntos suspensivos y la fila Ambiente · Comida · Servicio cabe en una sola línea.
+- Lectura en vivo: en cada visita la página consulta directamente la hoja de Google «Reviews» (endpoint gviz, sin clave ni inicio de sesión; la hoja es visible con el enlace) y selecciona las 15 reseñas con texto más recientes más las 5 sin texto más recientes del local (filtro por columna título = «Mi Restaurante», orden por estrellas y fecha), 20 tarjetas; el encabezado muestra el puntaje y el total de reseñas de la hoja. Las 20 tarjetas incrustadas en el HTML quedan como respaldo: si la hoja no responde en 8 segundos, la página muestra la copia guardada.
+- Hoja: «Reviews», ID `1f0LRmYpnFmrkakZCc3Io-MaacufkglGM`, pestaña Sheet1 (gid `1773170214`). Para otro cliente solo cambian el ID de la hoja, el gid y el nombre del local, definidos como constantes al inicio del script de la sección.
+- Nota de fidelidad al dato: en la hoja, dos reseñas de la copia guardada (Nuria Materán y Fred Fer) no traen valores de Ambiente/Comida/Servicio; en vivo su tarjeta no muestra esa fila.
