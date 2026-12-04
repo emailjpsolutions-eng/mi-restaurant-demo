@@ -118,6 +118,8 @@ section{padding:88px 0}
 .nav-in{max-width:1180px;margin:0 auto;padding:0 24px;min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px}
 .brand{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.55rem;font-weight:700;text-decoration:none;letter-spacing:.01em}
 .brand span{color:#e8a266}
+.brand{display:inline-flex;align-items:center;gap:10px}
+.brand-logo{width:44px;height:44px;border-radius:10px;object-fit:cover;display:block}
 .nav-links{display:flex;align-items:center;gap:6px}
 .nav-links a{text-decoration:none;font-size:.95rem;font-weight:500;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center}
 .nav-links a:hover{text-decoration:underline;text-underline-offset:4px}
@@ -288,7 +290,7 @@ footer details summary{cursor:pointer;min-height:36px;display:inline-flex;align-
 
 <header class="nav">
   <div class="nav-in">
-    <a class="brand" href="#inicio">Mi <span>Restaurant</span></a>
+    <a class="brand" href="#inicio"><img class="brand-logo" src="logo-mirestaurant.jpg" alt="Logo Mi Restaurant" width="44" height="44">Mi <span>Restaurant</span></a>
     <nav class="nav-links" aria-label="Principal">
       <a href="#especialidades">Especialidades</a>
       <a href="#lugar">El lugar</a>
